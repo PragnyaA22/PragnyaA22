@@ -51,7 +51,7 @@ A project that converts mechanical input into electrical energy and demonstrates
 ## 🌐 Connect With Me
 
 - GitHub: https://github.com/PragnyaA22
-- LinkedIn: https://linkedin.com/pragnya-arikeri
+- LinkedIn: https://www.linkedin.com/in/pragnya-arikeri
 
 ---
 
